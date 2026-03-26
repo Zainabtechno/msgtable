@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drop Us a Message</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Drop us a Message!</h1>
+
+    <form id="contactForm">
+
+        <div class="row">
+            <div class="input-group">
+                <label>First Name *</label>
+                <input type="text" id="firstName" placeholder="Text" required>
+            </div>
+
+            <div class="input-group">
+                <label>Last Name *</label>
+                <input type="text" id="lastName" placeholder="Text" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="input-group">
+                <label>Telephone</label>
+                <input type="tel" id="phone">
+            </div>
+
+            <div class="input-group">
+                <label>Email *</label>
+                <input type="email" id="email" placeholder="testing@test.ca" required>
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label>Message *</label>
+            <textarea id="message" rows="6" required></textarea>
+        </div>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
